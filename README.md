@@ -1,2 +1,0 @@
-# cartoon-calculator
-Лол
